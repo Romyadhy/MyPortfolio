@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   description: "Official credentials, technical certifications, and achievements.",
 };
 
-// ponytail: renders static certifications grid with animated stagger, no extra state machine or heavy modal library
 export default function CertificationsPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-12 pb-12 sm:pb-20">
@@ -42,17 +41,16 @@ export default function CertificationsPage() {
           </StaggerItem>
         ))}
 
-        {/* Scalable placeholder card for upcoming achievements */}
         <StaggerItem>
           <div className="border border-dashed border-border rounded-xl p-8 flex flex-col items-center justify-center text-center h-full min-h-[340px] bg-surface/30">
             <div className="w-12 h-12 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent-light mb-4">
               <Sparkles size={20} />
             </div>
             <h3 className="font-semibold text-foreground text-base mb-1">
-              More In Progress
+              Coming Soon
             </h3>
             <p className="text-xs text-muted max-w-xs leading-relaxed">
-              Continuously learning and exploring new technologies, cloud architectures, and development practices.
+              Continuously learning about all the tech things.
             </p>
           </div>
         </StaggerItem>
